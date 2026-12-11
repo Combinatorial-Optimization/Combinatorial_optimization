@@ -24,7 +24,7 @@ At 500 cities, the recorded execution time was approximately 0.079 seconds. At 8
 
 This growth highlights the computational cost of local-search optimization on larger inputs. The sequential implementation uses one starting point, so its result also depends on the quality of that initial tour.
 
-See `graphs/sequential_execution_time.png` and `results/sequential_results.csv`.
+See [graphs/Figure_1_Sequential_Execution_Time.png](graphs/Figure_1_Sequential_Execution_Time.png) and [results/sequential_results.csv](results/sequential_results.csv).
 
 ## 4. OpenMP Performance
 
@@ -42,7 +42,7 @@ Increasing the thread count from 4 to 12 reduced the measured search time by app
 
 At 500 cities, 12 threads were slower than 4 threads. For smaller workloads, thread-management overhead and other parallelization costs can outweigh the benefits of additional threads.
 
-See `graphs/openmp_execution_time.png` and `results/openmp_results.csv`.
+See [graphs/Figure_2_OpenMP_Execution_Time.png](graphs/Figure_2_OpenMP_Execution_Time.png) and [results/openmp_results.csv](results/openmp_results.csv)
 
 ## 5. Thread Scaling
 
