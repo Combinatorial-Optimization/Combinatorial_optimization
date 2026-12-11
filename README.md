@@ -4,7 +4,7 @@ Identify a suitable real-world combinatorial optimization problem and develop a 
 
 # Parallel & Sequential Traveling Salesperson Problem (TSP) Solvers
 
-A high-performance C implementation and benchmarking suite for the **Traveling Salesperson Problem (TSP)** evaluated on the **Kaggle Traveling Santa 2018 – Prime Paths** dataset (`cities.csv`).
+A high-performance C implementation and benchmarking suite for the **Traveling Salesperson Problem (TSP)** evaluated on the **[Kaggle Traveling Santa 2018 – Prime Paths](https://www.kaggle.com/competitions/traveling-santa-2018-prime-paths/data)** dataset.
 
 This repository provides both a modular **sequential baseline** and a **multi-threaded parallel solver** utilizing **OpenMP shared-memory parallelism**.
 
